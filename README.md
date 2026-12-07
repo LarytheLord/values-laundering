@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24941581.svg)](https://doi.org/10.5281/zenodo.24941581)
+
 > ### GOAI 2026 · Track 3 · Open Exploration · Team Guild (No. 12)
 > **本仓库即复赛提交作品 / This repository is the semi-final submission.** Frozen at tag
 > [`v1.0-goai-semifinal`](https://github.com/LarytheLord/values-laundering/releases/tag/v1.0-goai-semifinal).
