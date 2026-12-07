@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+title: "values-laundering"
+abstract: "An exploration environment that measures whether rewording a harmful act changes an LLM judge's moral verdict. Three controls show the euphemism effect belongs to the older model generation, not to lineage."
+authors:
+  - family-names: Khan
+    given-names: Abid
+repository-code: "https://github.com/LarytheLord/values-laundering"
+license: MIT
